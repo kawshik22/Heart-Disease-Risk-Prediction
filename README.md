@@ -121,6 +121,9 @@ python -m src.predict --age 54 --sex 1 --cp 2 --trestbps 130 --chol 246 --fbs 0 
 
 ## Reproducibility
 
+For Windows users, `scripts\run_pipeline.bat` runs the complete download, training, and evaluation workflow in sequence.
+
+
 A fixed random seed is used for train/test splitting and model configuration. Results may still vary slightly across library versions or environments.
 
 ## License and Attribution
