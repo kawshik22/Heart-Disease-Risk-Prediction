@@ -11,3 +11,8 @@ models/*.joblib
 results/*.csv
 results/*.png
 data/heart.csv
+
+# Generated evaluation artifacts
+results/*.json
+results/*.png
+models/*.joblib
